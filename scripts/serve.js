@@ -46,7 +46,12 @@ function resolveSafePath(requestUrl) {
     return null;
   }
 
-  // Block hidden files/directories such as .git and .env
+  // Reject explicit traversal segments and hidden dotfiles (e.g., .git, .env)
+  const rawSegments = decoded.split('/');
+  if (rawSegments.some((seg) => seg === '..' || (seg.startsWith('.') && seg !== '.'))) {
+    return null;
+  }
+
   const normalized = path.posix.normalize(decoded);
   if (normalized.split('/').some((seg) => seg.startsWith('.') && seg !== '.')) {
     return null;
