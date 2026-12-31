@@ -1,0 +1,20 @@
+# Dependencies (none expected, kept for safety)
+node_modules/
+
+# Logs and debug output
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage / test artifacts
+coverage/
+.nyc_output/

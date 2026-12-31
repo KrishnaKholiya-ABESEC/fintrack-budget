@@ -1,0 +1,28 @@
+{
+  "name": "fintrack-budget",
+  "version": "1.0.0",
+  "description": "A zero-dependency personal expense and budget dashboard built with Vanilla ES6 modules, HTML5 Canvas charts, and localStorage persistence.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "dev": "node scripts/serve.js --port 4173",
+    "test": "node --test tests/*.test.js",
+    "check": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "finance",
+    "budget",
+    "expense-tracker",
+    "dashboard",
+    "vanilla-js",
+    "es-modules",
+    "canvas-charts",
+    "localstorage"
+  ],
+  "author": "Krishna Kholiya",
+  "license": "MIT"
+}
